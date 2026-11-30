@@ -4961,6 +4961,176 @@
       "thesis_summary": "現金層 70% 維持：反彈發生於薄量日，調查/出口管制/關稅/升息疑慮未解",
       "confidence": "強",
       "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "high_risk",
+      "ticker": "AXTI",
+      "price_at_rec": 37.96,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "基礎材料層核心卡點；InP 磊晶基板雙寡頭。窗口內無實質新消息（僅 11/30 財經會議參與公告；最新財報為 10/29，Tongmei 約",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "high_risk",
+      "ticker": "AEHR",
+      "price_at_rec": 46.35,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "測試設備層次級卡點；FY27 Q1 創紀錄營收 $33.0M、全年展望上修至 $150M；窗口內無新公司消息。一週 +16.34%、一月 -",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "high_risk",
+      "ticker": "FORM",
+      "price_at_rec": 80.57,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "測試/量測層次級卡點；晶圓探針卡。無新公司消息（最新：11/11 Jefferies 初評 Buy $102、10/28 財報後產能滿載使近期",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "high_risk",
+      "ticker": "AAOI",
+      "price_at_rec": 42.08,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "光收發模組層（Phase 2）次級卡點；$550M ATM 增資（11/17 公告）仍懸在頭上；11/25 隨光通訊同業下挫。本日無新公司消息。一月 -46.8",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "high_risk",
+      "ticker": "INTC",
+      "price_at_rec": 59.2,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "晶圓代工/IC 設計層次級卡點（美國本土先進製程第二來源）；【固定追蹤】新聞：SK hynix 俄亥俄廠計畫傳可能利用 Intel 閒置園區（Stocktwits，偏正面、未驗證）",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "high_risk",
+      "ticker": "POET",
+      "price_at_rec": 4.04,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "CPO 光學整合層（Phase 3）次級卡點；11/16 Q3 後的負面解讀窗口於今日到期，窗口內無新負面，新聞回到中性。目標價單一分析師，可靠度低。",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "stable",
+      "ticker": "TSM",
+      "price_at_rec": 365.37,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "代工層核心卡點；先進製程壟斷。11/20 起的出口管制標題已移出近期標題列，窗口內無新證實或澄清；新聞回到中性（MarketWatch「",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "stable",
+      "ticker": "ASML",
+      "price_at_rec": 1316.13,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "設備層核心卡點；EUV 微影獨供。Morgan Stanley 列入 Fresh Money Buy List、JPMorgan 重申 ",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "stable",
+      "ticker": "LRCX",
+      "price_at_rec": 198.08,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "設備層次級卡點；蝕刻/沉積設備寡佔。Bernstein 點名折價買進的晶片股、Morgan Stanley 加入買進名單（皆正面標題，內",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "stable",
+      "ticker": "NVDA",
+      "price_at_rec": 152.55,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "GPU 生態系層已定價（非卡點）；Reuters 11/30：新任合規長歸 CEO Huang 管轄，引發治理疑慮；Huang 即將赴國會聽證（標題）；既",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "stable",
+      "ticker": "MU",
+      "price_at_rec": 690.46,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "記憶體層（Phase 1）次級卡點；HBM 三寡頭。本日記憶體股延續漲勢（MarketWatch「11 月重挫，12 月能否轉運」）；11/24 BNP P",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "stable",
+      "ticker": "AMD",
+      "price_at_rec": 427.78,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "GPU/CPU 層次級卡點（GPU 第二來源、x86 雙寡頭）；【固定追蹤】11/19 空頭報告已逾 10 天、窗口內無新發展；新增分析師預估 OpenAI 相關 TensorWave",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "stable",
+      "ticker": "MSFT",
+      "price_at_rec": 487.2,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "Hyperscaler（AI 需求驗證方）非卡點；【固定追蹤】依 SKILL 原則 hyperscaler 非卡點，因使用者指定而納入穩定組。Code Red 事件已過期",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "etf",
+      "ticker": "SMH",
+      "price_at_rec": 449.22,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "核心層 20%：半導體大盤型；一月 -20.02%。維持 20%。",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "etf",
+      "ticker": "BOTZ",
+      "price_at_rec": 31.2,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "主題衛星層 5%：機器人主題；一月 -6.64%。維持 5%。",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "etf",
+      "ticker": "EWY",
+      "price_at_rec": 144.75,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "主題衛星層 5%：記憶體代理（Samsung/SK Hynix）；一月 -10.55%。維持 5%。",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "etf",
+      "ticker": "SGOV",
+      "price_at_rec": 100.71,
+      "spy_at_rec": 732.92,
+      "thesis_summary": "避險層 70%：現金層，維持 70%。",
+      "confidence": "強",
+      "version": "v2"
     }
   ]
 }
