@@ -5131,6 +5131,176 @@
       "thesis_summary": "避險層 70%：現金層，維持 70%。",
       "confidence": "強",
       "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "high_risk",
+      "ticker": "AXTI",
+      "price_at_rec": 40.03,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "基礎材料層核心卡點：InP 磊晶基板雙寡頭。窗口內無新公司消息（11/30 財經會議公告；最新財報 10/29）。Beta 2.11、Sho",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "high_risk",
+      "ticker": "AEHR",
+      "price_at_rec": 54.02,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "測試設備層次級卡點：收到 OpenLight Photonics 首筆 FOX-XP 量產晶圓級burn-in 訂單（2027 Q2 安裝）",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "high_risk",
+      "ticker": "FORM",
+      "price_at_rec": 81.93,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "測試/量測層次級卡點：晶圓探針卡。無新公司消息（11/11 Jefferies 初評 Buy $102、10/28 財報後產能滿載使近期成長持",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "high_risk",
+      "ticker": "AAOI",
+      "price_at_rec": 43.8,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "光收發模組層（Phase 2）次級卡點：$550M ATM 增資（11/17 公告）仍懸而未決，一月 -36.6%。本日無新公司消息，隨市場反彈。",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "high_risk",
+      "ticker": "INTC",
+      "price_at_rec": 62.54,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "晶圓代工/IC 設計層次級卡點（美國本土先進製程第二來源）：【固定追蹤】新聞同時有 Microsoft Azure 基礎設施合作、CEO 11 月買進（正面）與股東集體訴訟、裁員、",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "high_risk",
+      "ticker": "POET",
+      "price_at_rec": 4.53,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "CPO 光學整合層（Phase 3）次級卡點：本日單日 +12.13%，窗口內無新公司消息，屬超賣反彈。目標價單一分析師，可靠度低。",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "stable",
+      "ticker": "TSM",
+      "price_at_rec": 378.32,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "代工層核心卡點：先進製程壟斷。董事會核准最多 $1B 投資 Anthropic/OpenAI、德州 $22.6B 廠報導、10 月營收約",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "stable",
+      "ticker": "ASML",
+      "price_at_rec": 1332.5,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "設備層核心卡點：EUV 微影獨供。Morgan Stanley Fresh Money Buy List（預期半導體反彈）、Q3 上修 ",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "stable",
+      "ticker": "LRCX",
+      "price_at_rec": 207.14,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "設備層次級卡點：蝕刻/沉積設備寡佔。與 A*STAR 簽矽光子研發協議（小幅正面）；CEO 近數月多次賣股。P/E 30.8、遠期 17",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "stable",
+      "ticker": "NVDA",
+      "price_at_rec": 156.67,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "GPU 生態系層已定價（非卡點）：Bloomberg 報導川普政府評估取得 NVIDIA 政府持股；Huang 已出席國會聽證、證券訴訟與 SEC/國會調",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "stable",
+      "ticker": "MU",
+      "price_at_rec": 731.58,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "記憶體層（Phase 1）次級卡點：HBM 三寡頭。公司揭露延伸至 2031 年的長約、CEO 預期供給吃緊至 2028（正面），但 11/24 BNP 降",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "stable",
+      "ticker": "AMD",
+      "price_at_rec": 463.7,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "GPU/CPU 層次級卡點（GPU 第二來源、x86 雙寡頭）：【固定追蹤】宣布與 Waymo 多年期 CPU 等技術供應協議，股價單日 +8.4%（公司公告，正面）；Erste 11",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "stable",
+      "ticker": "MSFT",
+      "price_at_rec": 475.46,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "Hyperscaler（AI 需求驗證方）非卡點：【固定追蹤】依 SKILL 原則 hyperscaler 非卡點，因使用者指定而納入穩定組。本日 -2.41%、RSI ",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "etf",
+      "ticker": "SMH",
+      "price_at_rec": 467.13,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "核心層 20%：半導體大盤型；一月 -10.60%。維持 20%。",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "etf",
+      "ticker": "BOTZ",
+      "price_at_rec": 31.26,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "主題衛星層 5%：機器人主題；一月 -2.98%。維持 5%。",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "etf",
+      "ticker": "EWY",
+      "price_at_rec": 149.04,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "主題衛星層 5%：記憶體代理（Samsung/SK Hynix）；一月 -2.52%。維持 5%。",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "etf",
+      "ticker": "SGOV",
+      "price_at_rec": 100.4,
+      "spy_at_rec": 739.05,
+      "thesis_summary": "避險層 70%：現金層，維持 70%。",
+      "confidence": "強",
+      "version": "v2"
     }
   ]
 }
