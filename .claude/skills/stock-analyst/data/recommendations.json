@@ -5641,6 +5641,176 @@
       "thesis_summary": "避險70%：現金層，維持 70%。",
       "confidence": "強",
       "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "high_risk",
+      "ticker": "AXTI",
+      "price_at_rec": 36.7,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "基礎材料層 · 核心卡點：InP 磊晶基板雙寡頭。窗口內無新公司消息（最新財報 10/29，Q3 指引約 $90M）。Beta 2.13、Short Float 22",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "high_risk",
+      "ticker": "AEHR",
+      "price_at_rec": 51.43,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "測試設備層 · 次級卡點：12/1 OpenLight Photonics 首筆 FOX-XP 量產 burn-in 訂單；11/2 營收創高 $33.0M、全年指引",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "high_risk",
+      "ticker": "FORM",
+      "price_at_rec": 79.83,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "測試/量測層 · 次級卡點：晶圓探針卡。無實質新消息（11/11 Jefferies 看多、10/28 財報後產能滿載）。P/E 36.5、遠期 18.3；一季 -23",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "high_risk",
+      "ticker": "AAOI",
+      "price_at_rec": 39.25,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "光收發模組層（Phase 2）· 次級卡點：$550M ATM 增資壓抑股價；12/2 Marvell 事件拖累光學股，12/3 ST 併購光子新創使 AAOI 一度反彈，12/4 隨",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "high_risk",
+      "ticker": "INTC",
+      "price_at_rec": 58.51,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "晶圓代工/IC 設計層 · 次級卡點（美國本土先進製程第二來源）：【固定追蹤】12/4 OpenAI 營收低於內部目標的報導引發 AI 晶片股賣壓，Intel 同步下跌；Tesla 備案與 Terafab ",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "high_risk",
+      "ticker": "POET",
+      "price_at_rec": 4.3,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "CPO 光學整合層（Phase 3）· 次級卡點：最新為 11/16 Q3 營收 $1.03M +244%（營收低於預期 -35.9%）；多家律所證券訴訟調查；一季 -45.7%。",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "stable",
+      "ticker": "TSM",
+      "price_at_rec": 358.41,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "代工層 · 核心卡點：先進製程壟斷。Ayar Labs/MediaTek COUPE tape-out（12/3 正面）；12/4 隨 AI 賣壓 -4.7%，無",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "stable",
+      "ticker": "ASML",
+      "price_at_rec": 1323.35,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "設備層 · 核心卡點：EUV 微影獨供。Deutsche Bank 降目標價至 €1,750（原 €2,150），理由為晶片股進入 AI 消化期；MATCH 法案",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "stable",
+      "ticker": "LRCX",
+      "price_at_rec": 196.5,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "設備層 · 次級卡點：蝕刻/沉積設備寡佔。本期無公司特定新聞（BofA 庫藏股支撐、Goldman 調評級屬產業面）。P/E 29.2、遠期 16.2。**信心由",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "stable",
+      "ticker": "NVDA",
+      "price_at_rec": 138.81,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "GPU 生態系層 · 已定價（非卡點）：12/4 -7.8%：Reuters 報導 Nvidia 因季報（10-Q）延遲申報而下跌、傳暫停伺服器出貨做合規複查（買家等待逾 8 週，",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "stable",
+      "ticker": "MU",
+      "price_at_rec": 727.08,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "記憶體層（Phase 1）· 次級卡點：Goldman 12/3 升評 Buy（目標價 $1,100）；12/4 雖 -4.5%，週漲 +12.4%，Yahoo 標題稱 Nvidi",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "stable",
+      "ticker": "AMD",
+      "price_at_rec": 451.14,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "GPU/CPU 層 · 次級卡點（GPU 第二來源、x86 雙寡頭）：【固定追蹤】**信心由中降弱**：12/4 OpenAI 營收低於內部目標的報導直接衝擊 AMD（與 OpenAI 有合作關係），股價 -8",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "stable",
+      "ticker": "MSFT",
+      "price_at_rec": 450.0,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "Hyperscaler（AI 需求驗證方）· 非卡點：【固定追蹤】依 SKILL 原則 hyperscaler 非卡點，因使用者指定而納入。Barron's：MSFT 不再「躲過 AI 賣壓」；",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "etf",
+      "ticker": "SMH",
+      "price_at_rec": 440.79,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "核心15%：半導體大盤型；一月 -12.6%。由 20% 降至 15%。",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "etf",
+      "ticker": "BOTZ",
+      "price_at_rec": 30.39,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "主題衛星5%：機器人主題；一月 -7.4%。維持 5%。",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "etf",
+      "ticker": "EWY",
+      "price_at_rec": 148.08,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "主題衛星5%：記憶體代理（Samsung/SK Hynix）；週 +9.0%、一月 -2.7%。維持 5%。",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "etf",
+      "ticker": "SGOV",
+      "price_at_rec": 100.47,
+      "spy_at_rec": 728.08,
+      "thesis_summary": "避險75%：現金層，由 70% 上調至 75%。",
+      "confidence": "強",
+      "version": "v2"
     }
   ]
 }
