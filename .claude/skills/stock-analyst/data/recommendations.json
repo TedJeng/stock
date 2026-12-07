@@ -5811,6 +5811,176 @@
       "thesis_summary": "避險75%：現金層，由 70% 上調至 75%。",
       "confidence": "強",
       "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "high_risk",
+      "ticker": "AXTI",
+      "price_at_rec": 33.72,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "基礎材料層核心卡點，InP 雙寡頭；系統性回檔中續跌，論點未變",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "high_risk",
+      "ticker": "AEHR",
+      "price_at_rec": 45.89,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "測試設備層次級卡點，OpenLight 訂單；維持中",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "high_risk",
+      "ticker": "FORM",
+      "price_at_rec": 76.47,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "測試/量測層次級卡點，產能滿載；維持弱",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "high_risk",
+      "ticker": "AAOI",
+      "price_at_rec": 35.45,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "光模組層次級卡點（Phase 2），ATM 增資壓抑；維持弱",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "high_risk",
+      "ticker": "INTC",
+      "price_at_rec": 55.64,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "晶圓代工層次級卡點（固定追蹤）；維持弱",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "high_risk",
+      "ticker": "POET",
+      "price_at_rec": 3.94,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "CPO 光學整合層（Phase 3）次級卡點；維持弱",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "stable",
+      "ticker": "TSM",
+      "price_at_rec": 340.8,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "代工層核心卡點；新聞回正向，維持強",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "stable",
+      "ticker": "ASML",
+      "price_at_rec": 1333.57,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "設備層核心卡點，EUV 獨供；維持強",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "stable",
+      "ticker": "LRCX",
+      "price_at_rec": 190.42,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "設備層次級卡點；維持弱",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "stable",
+      "ticker": "NVDA",
+      "price_at_rec": 130.87,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "GPU 生態系已定價非卡點；新聞續反向，仍為首要剔除觀察",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "stable",
+      "ticker": "MU",
+      "price_at_rec": 678.12,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "記憶體層（Phase 1）次級卡點；降評後中→弱",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "stable",
+      "ticker": "AMD",
+      "price_at_rec": 428.69,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "GPU 第二來源（固定追蹤）；維持弱",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "stable",
+      "ticker": "MSFT",
+      "price_at_rec": 458.57,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "Hyperscaler 非卡點（固定追蹤）；維持弱",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "etf",
+      "ticker": "SMH",
+      "price_at_rec": 423.32,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "半導體大盤核心 15%",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "etf",
+      "ticker": "BOTZ",
+      "price_at_rec": 29.77,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "機器人主題衛星 5%",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "etf",
+      "ticker": "EWY",
+      "price_at_rec": 144.15,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "記憶體代理衛星 5%",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "etf",
+      "ticker": "SGOV",
+      "price_at_rec": 100.47,
+      "spy_at_rec": 721.14,
+      "thesis_summary": "避險 75%：現金層，維持",
+      "confidence": "強",
+      "version": "v2"
     }
   ]
 }
