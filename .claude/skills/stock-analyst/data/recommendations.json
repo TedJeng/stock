@@ -6321,6 +6321,176 @@
       "thesis_summary": "避險 75%：現金層，維持",
       "confidence": "強",
       "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "high_risk",
+      "ticker": "AXTI",
+      "price_at_rec": 32.67,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "基礎材料層核心卡點，InP 雙寡頭",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "high_risk",
+      "ticker": "AEHR",
+      "price_at_rec": 44.29,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "測試設備層次級卡點，burn-in 測試",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "high_risk",
+      "ticker": "FORM",
+      "price_at_rec": 72.8,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "測試量測層次級卡點，晶圓探針卡",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "high_risk",
+      "ticker": "AAOI",
+      "price_at_rec": 34.46,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "光模組層次級卡點，Phase 2",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "high_risk",
+      "ticker": "INTC",
+      "price_at_rec": 53.28,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "美國本土代工第二來源（固定追蹤）",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "high_risk",
+      "ticker": "POET",
+      "price_at_rec": 3.91,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "CPO 光學整合層次級卡點，Phase 3",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "stable",
+      "ticker": "TSM",
+      "price_at_rec": 324.26,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "先進製程代工壟斷，核心卡點",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "stable",
+      "ticker": "ASML",
+      "price_at_rec": 1247.01,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "EUV 微影獨供，核心卡點",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "stable",
+      "ticker": "LRCX",
+      "price_at_rec": 177.87,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "蝕刻/沉積寡佔，次級卡點",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "stable",
+      "ticker": "NVDA",
+      "price_at_rec": 125.57,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "GPU 生態系層，已定價非卡點",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "stable",
+      "ticker": "MU",
+      "price_at_rec": 709.77,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "HBM 三寡頭，記憶體 Phase 1",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "stable",
+      "ticker": "AMD",
+      "price_at_rec": 407.45,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "GPU 第二來源、x86 雙寡頭（固定追蹤）",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "stable",
+      "ticker": "MSFT",
+      "price_at_rec": 441.6,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "Hyperscaler AI 需求驗證方（固定追蹤）",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "etf",
+      "ticker": "SMH",
+      "price_at_rec": 413.49,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "核心 10%（自 15% 下調）",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "etf",
+      "ticker": "BOTZ",
+      "price_at_rec": 29.17,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "機器人主題衛星 5%",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "etf",
+      "ticker": "EWY",
+      "price_at_rec": 142.93,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "記憶體代理衛星 5%",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "etf",
+      "ticker": "SGOV",
+      "price_at_rec": 100.5,
+      "spy_at_rec": 703.5,
+      "thesis_summary": "避險 80%：現金層，自 75% 上調",
+      "confidence": "強",
+      "version": "v2"
     }
   ]
 }
