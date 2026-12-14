@@ -6661,6 +6661,176 @@
       "thesis_summary": "避險 80%：現金層，維持 80%",
       "confidence": "強",
       "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "high_risk",
+      "ticker": "AXTI",
+      "price_at_rec": 32.41,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "基礎材料層 · 核心卡點：InP 磊晶基板雙寡頭。月 -25.6%、季 -43.8%；Short Float 28.5%，12/8 董事擬售股；分",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "high_risk",
+      "ticker": "AEHR",
+      "price_at_rec": 43.27,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "測試設備層 · 次級卡點：週 -5.7%、月 -29.1%、季 -47.0%；無新公司消息（最新為 12/1 OpenLight 首張量產訂單）；",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "high_risk",
+      "ticker": "FORM",
+      "price_at_rec": 72.98,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "測試/量測層 · 次級卡點：-4.8% 回吐前日反彈；週 -4.6%、月 -21.0%、季 -28.2%；分析師 7 Buy/2 Hold；Finv",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "high_risk",
+      "ticker": "AAOI",
+      "price_at_rec": 32.97,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "光收發模組層（Phase 2）· 次級卡點：季 -65.4%、月 -37.6%；$550M ATM 增資仍是 serenity 框架點名的失效訊號；CFO 12/1",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "high_risk",
+      "ticker": "INTC",
+      "price_at_rec": 51.86,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "晶圓代工/IC 設計層 · 次級卡點（美國本土先進製程第二來源）：【固定追蹤】-5.1%，週 -6.8%、月 -15.3%；虧損（Forward P/E 28.9）；分析師 4 Buy/",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "high_risk",
+      "ticker": "POET",
+      "price_at_rec": 3.73,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "CPO 光學整合層（Phase 3）· 次級卡點：-4.5%，逼近 52 週低 $3.20；僅 1 位分析師（Northland）；Short Float 23.3%；Q",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "stable",
+      "ticker": "TSM",
+      "price_at_rec": 323.2,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "代工層 · 核心卡點：先進製程代工壟斷。-2.4%，週 -5.2%、月 -20.3%；11 月營收 NT$561.9B（年增 64%）、傳規劃",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "stable",
+      "ticker": "ASML",
+      "price_at_rec": 1271.57,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "設備層 · 核心卡點：EUV 微影獨供。-3.2%，週 -4.7%、月 -15.1%；美國 MATCH Act（針對對中銷售）推進，JPMor",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "stable",
+      "ticker": "LRCX",
+      "price_at_rec": 174.49,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "設備層 · 次級卡點：-4.2%，月 -25.4%、季 -35.6%；12/9 WSJ 稱對中 AI 新規壓抑設備股，新聞反向未解除；Forw",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "stable",
+      "ticker": "NVDA",
+      "price_at_rec": 123.62,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "GPU 生態系層 · 已定價（非卡點）：週 -5.5%、季 -41.7%，創新低（IBD）；參議員要求立即停止對中國/東南亞 AI 晶片銷售（MarketWat",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "stable",
+      "ticker": "MU",
+      "price_at_rec": 739.65,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "記憶體層（Phase 1）· 次級卡點：-2.3%，週後仍為本組相對強者（月 -7%、季 -20%）；BofA 降目標至 $950、Bernstein 12/7",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "stable",
+      "ticker": "AMD",
+      "price_at_rec": 408.5,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "GPU/CPU 層 · 次級卡點（GPU 第二來源、x86 雙寡頭）：【固定追蹤】-2.8%，月 -30.2%；Forward P/E 23.0、13 Buy/3 Hold；12/10 標題",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "stable",
+      "ticker": "MSFT",
+      "price_at_rec": 428.19,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "Hyperscaler（AI 需求驗證方）· 非卡點：【固定追蹤】-2.7%，週 -6.6%、月 -18.1%、RSI 29.1；Azure 儲存當機（12/13，Micro",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "etf",
+      "ticker": "SMH",
+      "price_at_rec": 414.88,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "核心 10%：半導體大盤型；週 -2.0%、月 -17.3%、季 -23.5%",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "etf",
+      "ticker": "BOTZ",
+      "price_at_rec": 29.4,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "主題衛星 5%：機器人主題；週 -1.2%、季 -15.1%",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "etf",
+      "ticker": "EWY",
+      "price_at_rec": 139.47,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "主題衛星 5%：記憶體代理；週 -3.3%、季 -21.0%",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "etf",
+      "ticker": "SGOV",
+      "price_at_rec": 100.56,
+      "spy_at_rec": 697.43,
+      "thesis_summary": "避險 80%：現金層，維持 80%",
+      "confidence": "強",
+      "version": "v2"
     }
   ]
 }
