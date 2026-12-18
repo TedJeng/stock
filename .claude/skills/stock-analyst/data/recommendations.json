@@ -7342,6 +7342,176 @@
       "thesis_summary": "避險 80%：現金層，維持 80%：單日 SPY +3.3% 屬急漲反彈，SPY 仍低於 50/200 日均線，12/17 MU 盤後",
       "confidence": "強",
       "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "high_risk",
+      "ticker": "AXTI",
+      "price_at_rec": 41.22,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "基礎材料層 · 核心卡點：InP 磊晶基板雙寡頭。續彈 +6.9%，週 +22.5%、季 -48.4%；Sales Q/Q +162.6%；Sho",
+      "confidence": "中",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "high_risk",
+      "ticker": "AEHR",
+      "price_at_rec": 57.04,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "測試設備層 · 次級卡點：+3.7%，週 +27.4%、季 -41.2%；12/1 OpenLight 首張量產訂單、11 月財報上調全年營收至 ",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "high_risk",
+      "ticker": "FORM",
+      "price_at_rec": 84.2,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "測試/量測層 · 次級卡點：持平（-0.07%），週 +9.8%、季 -29.4%；10/28 財報超預期；7 Buy/2 Hold；Short F",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "high_risk",
+      "ticker": "AAOI",
+      "price_at_rec": 35.4,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "光收發模組層（Phase 2） · 次級卡點：-4.9%，月 -13.2%、季 -67.4%、RSI 39.6；12/3 Marvell/Lumentum 併購與 S",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "high_risk",
+      "ticker": "INTC",
+      "price_at_rec": 58.8,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "晶圓代工/IC 設計層 · 次級卡點（美國本土先進製程第二來源）：+0.4%，週 +7.6%、季 -51.7%；虧損（EPS -2.39、Forward P/E 32.7）；4 Buy/",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "high_risk",
+      "ticker": "POET",
+      "price_at_rec": 4.29,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "CPO 光學整合層（Phase 3） · 次級卡點：+1.7%，週 +9.9%、季 -49.0%；Q3 營收僅 $1.03M；僅 1 位分析師；Short Float 23",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "stable",
+      "ticker": "TSM",
+      "price_at_rec": 355.06,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "先進製程代工壟斷 · 核心卡點：-0.6%，週 +7.3%、季 -20.2%；德州 Brazos County $22.6B 2nm 新廠已開始購地訂設",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "stable",
+      "ticker": "ASML",
+      "price_at_rec": 1434.43,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "EUV 微影獨供 · 核心卡點：+2.7%，週 +9.2%、季 -16.2%；Barron's 談其可能成歐洲首家兆元公司（正面），但 MATCH Ac",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "stable",
+      "ticker": "LRCX",
+      "price_at_rec": 197.18,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "設備層 · 次級卡點：-1.2%，週 +8.3%、季 -34.8%；Wells Fargo 下調目標價但維持 Overweight；10 Bu",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "stable",
+      "ticker": "AMAT",
+      "price_at_rec": 328.26,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "設備層 · 次級卡點（設備寡佔）：+0.5%，週 +5.9%、季 -29.3%；12/17 Trump 示意擴大對中出口（Finviz 頁面轉述）；11 ",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "stable",
+      "ticker": "MU",
+      "price_at_rec": 806.37,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "記憶體層（Phase 1） · 次級卡點：-6.2% 收 $806.37（盤後 -0.3%）；FQ1 創紀錄並增 $36B 回購，但 FQ2 指引未達高預期、分析",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "stable",
+      "ticker": "AMD",
+      "price_at_rec": 512.84,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "GPU/CPU 層 · 次級卡點（GPU 第二來源、x86 雙寡頭）：+1.1%，週 +22.0%、季 -16.7%；Wells Fargo 列為 2027 年首選（正面），同時有 Kapl",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "stable",
+      "ticker": "MSFT",
+      "price_at_rec": 452.15,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "Hyperscaler（AI 需求驗證方） · 非卡點：+2.95% 反彈，週 +2.8%、月 -11.0%、季 -9.9%、RSI 43.2；IBD 列為 2027 大型股首",
+      "confidence": "弱",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "etf",
+      "ticker": "SMH",
+      "price_at_rec": 470.61,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "核心 10%：半導體大盤型；週 +10.2%、季 -21.0%、RSI 53.8。維持 10%。（0.35%）",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "etf",
+      "ticker": "BOTZ",
+      "price_at_rec": 31.06,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "主題衛星 5%：機器人主題；週 +4.9%、季 -13.3%。維持 5%。（0.68%）",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "etf",
+      "ticker": "EWY",
+      "price_at_rec": 125.38,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "主題衛星 5%：記憶體代理；週 -11.95%、季 -33.7%，MU 指引失望再拖累，維持 5% 並列觀察，不加碼。（0.59%）",
+      "confidence": "強",
+      "version": "v2"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "etf",
+      "ticker": "SGOV",
+      "price_at_rec": 100.29,
+      "spy_at_rec": 727.39,
+      "thesis_summary": "避險 80%：現金層，維持 80%：SPY 三日反彈 +3.1% 仍低於 50/200 日均線，MU 指引失望顯示記憶體 Phase ",
+      "confidence": "強",
+      "version": "v2"
     }
   ]
 }
